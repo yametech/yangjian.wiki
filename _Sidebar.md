@@ -1,6 +1,6 @@
   * [[Home|Home]]
   * [[设计文档|设计文档]]
-  * [[开发|使用文档|开发文档]]
+  * 开发文档|功能使用文档
     * [[方法调用事件订阅|MethodEventSubscribe]]
     * [[链路|TraceUsage]]
     * [[调用量&延迟|QpsRtUsage]]
